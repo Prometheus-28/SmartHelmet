@@ -1,0 +1,12 @@
+# Secrets / credentials — do NOT commit
+**/twilio_2FA_recovery_code.txt
+**/google-services.json
+
+# Large binaries / installers (not project code)
+*.exe
+
+# Node
+**/node_modules/
+
+# OS / editor
+.DS_Store
